@@ -13,7 +13,7 @@ REQUIREMENTS
 
 INSTRUCTIONS
 
-- run ``` curl -L https://github.com/morph0z/BashKnows/releases/download/Release/BashKnows.tar.gz > BashKnows.tar.gz ```
+- run ``` curl -L https://github.com/morph0z/BashKnows/releases/download/release/BashKnows.tar.gz > BashKnows.tar.gz ```
 - extract the folder open ``` cd BashKnows/ ``` then run ``` ./bashknows.sh ```
 
 - OR: one line download ```curl -L https://github.com/morph0z/BashKnows/releases/download/release/BashKnows.tar.gz > BashKnows.tar.gz && tar -xvf BashKnows.tar.gz --one-top-level && rm BashKnows.tar.gz && cd BashKnows/ && ./bashknows.sh```
